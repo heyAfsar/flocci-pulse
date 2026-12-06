@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flocci Pulse - Live Polls, Surveys, XM (eNPS) &amp; Branching Assessments</title>
+  <meta name="description" content="Nine engagement and feedback formats in one real-time platform: live polls, quizzes, word clouds, surveys, forms, petitions, live presentations, XM (eNPS), and persona assessments.">
+  <link rel="canonical" href="https://heyafsar.github.io/flocci-pulse/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Flocci Pulse - Run the Room. Understand Your People.">
+  <meta property="og:description" content="Nine formats on one polymorphic engine with live phone remote, AI Magic Wand, MCP server, true eNPS XM waves, and zero-signup audience participation.">
+  <meta property="og:url" content="https://heyafsar.github.io/flocci-pulse/">
+  <meta property="og:image" content="https://heyafsar.github.io/flocci-pulse/cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flocci Pulse - Live Polls, Surveys, XM &amp; Assessments">
+  <meta name="twitter:description" content="Nine engagement formats in one real-time platform with AI authoring, MCP server, and zero-signup participation.">
+  <meta name="twitter:image" content="https://heyafsar.github.io/flocci-pulse/cover.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Flocci Technologies",
+        "url": "https://flocci.in"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Flocci Pulse",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://pulse.flocci.in",
+        "description": "Unified audience engagement and feedback-intelligence platform supporting polls, quizzes, word clouds, surveys, forms, petitions, live presentations, employee XM (eNPS), and branching persona assessments with a built-in MCP server.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR",
+          "description": "Free to start with 1,000 Founders Gift credits plus 500 free monthly credits. Audience responses are always free."
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do audience participants need an account to respond in Flocci Pulse?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Participants join via a 6-letter PIN, QR code, or shared link with zero registration, zero app downloads, and no raw IP logging."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What formats does Flocci Pulse support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flocci Pulse supports nine formats on one unified engine: Polls, Quizzes (MCQ), Word Clouds, Surveys, Forms, Petitions, Live Presentations, Experience Management (XM with eNPS), and Persona Intelligence assessments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Flocci Pulse support MCP for AI assistants?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Flocci Pulse includes a built-in MCP server and OAuth 2.0 authorization endpoints so AI assistants can author, launch, and analyze polls, surveys, and XM programs programmatically."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f0e8;
+      --ink: #141821;
+      --muted: #4b5563;
+      --border: #e5e0d5;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-ink: #ffffff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 249, 246, 0.92);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; color: var(--ink); letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.94rem; font-weight: 500; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn-primary:hover { text-decoration: none; opacity: 0.94; }
+    .hero { padding: 48px 0 32px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+      margin: 0 0 16px;
+    }
+    .lead { font-size: 1.12rem; color: var(--muted); max-width: 720px; margin: 0 0 24px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+    .media-frame {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: 0 10px 30px rgba(20, 24, 33, 0.05);
+    }
+    .media-frame img { display: block; width: 100%; height: auto; }
+    section { padding: 40px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.7rem; letter-spacing: -0.02em; margin: 0 0 14px; }
+    h3 { font-size: 1.18rem; margin: 0 0 8px; }
+    p { margin: 0 0 14px; }
+    .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card-alt { background: var(--surface-alt); }
+    ul { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface-alt); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .footer-row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://pulse.flocci.in">Flocci Pulse</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#storyboard">Storyboard</a>
+        <a href="#formats">Nine Formats</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#comparison">Comparison</a>
+        <a href="llms.txt">llms.txt</a>
+      </nav>
+      <a class="btn btn-primary" href="https://pulse.flocci.in">Open Pulse</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" style="border-top: none;">
+      <span class="eyebrow">Flocci Flagship Product</span>
+      <h1>Run the room. Understand your people.</h1>
+      <p class="lead">Nine formats on one real-time platform: live polls, quizzes, word clouds, surveys, forms, petitions, live presentations, Experience Management (XM with true eNPS), and branching persona assessments.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://pulse.flocci.in">Launch Flocci Pulse</a>
+        <a class="btn" href="https://account.flocci.in/plans">Free Credits &amp; Plans</a>
+        <a class="btn" href="https://github.com/heyAfsar/flocci-pulse">GitHub Repository</a>
+      </div>
+      <div class="media-frame">
+        <img src="cover.png" alt="Flocci Pulse cover">
+      </div>
+    </section>
+
+    <section id="storyboard">
+      <h2>A Day Inside Flocci Pulse</h2>
+      <div class="grid">
+        <div class="card card-alt">
+          <h3>Before: Four Tools &amp; Broken Exports</h3>
+          <p>HR runs eNPS in Culture Amp and exports CSVs by hand. Speakers run live word clouds in Mentimeter, hit participant caps, and send Typeform links for follow-up surveys. L&amp;D builds competency assessments in a fourth tool. Every vendor charges a separate subscription.</p>
+        </div>
+        <div class="card">
+          <h3>After: One Engine, Zero Participant Friction</h3>
+          <p>Launch your quarterly XM wave with objectives prefilled from <strong>Flocci Library</strong> and audiences from <strong>Flocci Leads</strong>. Take the stage with a 6-letter PIN, QR code, phone remote, and moderated Q&amp;A. Run branching Persona assessments on the same platform, with zero-signup participation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="formats">
+      <h2>Nine Formats &amp; Core Capabilities</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Live Stage &amp; Audience</h3>
+          <ul>
+            <li><strong>Polls &amp; Word Clouds:</strong> Real-time voting and live term aggregation.</li>
+            <li><strong>Quizzes (MCQ):</strong> Named sections, classic and focus modes, timed scoring.</li>
+            <li><strong>Live Presentations:</strong> 6-letter PIN, QR join, phone remote, live canvas annotations, NTP-synced timers, and moderated Q&amp;A.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Surveys, Forms &amp; Petitions</h3>
+          <ul>
+            <li><strong>Surveys:</strong> Conditional branching and adaptive one-question steppers.</li>
+            <li><strong>Forms:</strong> Structured intake and event registrations.</li>
+            <li><strong>Petitions:</strong> Public campaign pages with supporter signatures and social previews.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>XM &amp; Persona Intelligence</h3>
+          <ul>
+            <li><strong>XM Waves:</strong> True eNPS, driver analysis, 0-100 sentiment scoring, verbatim clustering, and wave narratives.</li>
+            <li><strong>Persona Assessments:</strong> Multi-level branching, Choice Tally / Likert Average / Likert Sum scoring, consistency pairs, and team-compatibility grids.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>AI, MCP &amp; Privacy</h3>
+          <ul>
+            <li><strong>AI Magic Wand:</strong> Turn plain English or PDF/DOCX/CSV/image attachments into validated drafts.</li>
+            <li><strong>Built-in MCP Server:</strong> OAuth 2.0 + MCP tools for AI assistants.</li>
+            <li><strong>Privacy-First:</strong> Zero participant cookies or raw IP logging; strict personal vs. organization workspace isolation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecosystem">
+      <h2>Flocci Ecosystem Perspective</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Sibling App Connections</h3>
+          <p>Audience research in <strong>Flocci Leads</strong> and <strong>Workspaces</strong> prefills survey audiences automatically, while approved goals in <strong>Flocci Library</strong> flow into survey prompts. Follow-up execution plans coordinate with <strong>Flocci Projects</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Flocci Graph &amp; Search</h3>
+          <p>Emits privacy-safe activity events (<code>pulse.content.created</code>, <code>pulse.vote.submitted</code>, <code>pulse.session.started</code>, <code>pulse.response.submitted</code>) without ever storing vote choices or free-text answers. <strong>Flocci Chat</strong> surfaces your creation and participation metrics.</p>
+        </div>
+        <div class="card">
+          <h3>Account &amp; Credit Wallet</h3>
+          <p>Free to start at <a href="https://account.flocci.in/plans">account.flocci.in/plans</a> with a 1,000-credit Founders Gift plus 500 free monthly credits. Audience responses are always free and never blocked.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison">
+      <h2>Flocci Pulse vs. Competitors</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Flocci Pulse</th>
+              <th>Mentimeter</th>
+              <th>Typeform</th>
+              <th>Culture Amp</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9 Formats in 1 Engine</td>
+              <td>Yes (Polls, MCQ, Word Cloud, Survey, Form, Petition, Live, XM, Persona)</td>
+              <td>Live polls, Q&amp;A, quizzes</td>
+              <td>Forms &amp; surveys</td>
+              <td>Enterprise XM only</td>
+            </tr>
+            <tr>
+              <td>Live Phone Remote &amp; Canvas</td>
+              <td>Yes (6-letter PIN, QR, annotations, moderated Q&amp;A)</td>
+              <td>Slides &amp; PIN</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>XM eNPS &amp; Sentiment</td>
+              <td>Yes (waves, 0-100 sentiment, clustering, narratives)</td>
+              <td>Basic export</td>
+              <td>Manual integrations</td>
+              <td>Yes (enterprise tier)</td>
+            </tr>
+            <tr>
+              <td>Built-in MCP Server</td>
+              <td>Yes (OAuth 2.0 + MCP)</td>
+              <td>No</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Product Showcase</h2>
+      <div class="media-frame">
+        <img src="hero.png" alt="Flocci Pulse showcase">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>&copy; 2026 Flocci Technologies. Part of <a href="https://flocci.in">flocci.in</a>.</div>
+      <div>
+        <a href="https://pulse.flocci.in">pulse.flocci.in</a> &middot;
+        <a href="https://account.flocci.in/plans">account.flocci.in/plans</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

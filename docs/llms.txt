@@ -1,0 +1,30 @@
+# Flocci Pulse
+
+> Run the room. Understand your people.
+
+Flocci Pulse (https://pulse.flocci.in) is a unified audience engagement, survey, employee experience (XM), and branching persona assessment platform built by Flocci Technologies.
+
+## Links
+- Live App: https://pulse.flocci.in
+- Documentation: https://heyafsar.github.io/flocci-pulse/
+- Flocci Ecosystem: https://flocci.in
+- Plans & Free Credits: https://account.flocci.in/plans
+
+## Nine Formats on One Engine
+1. Polls: Instant live voting.
+2. Quizzes (MCQ): Named sections, classic and focus modes, timed scoring.
+3. Word Clouds: Real-time audience term aggregation.
+4. Surveys: Conditional branching and adaptive steppers.
+5. Forms: Structured intake and registrations.
+6. Petitions: Public campaigns with supporter signatures.
+7. Live Presentations: 6-letter join PIN, QR code, phone remote control, live drawing-canvas annotations, synchronized timers, and moderated upvotable Q&A.
+8. Experience Management (XM): Recurring survey waves, true eNPS, driver analysis, 0-100 async sentiment scoring, semantic verbatim clustering, and AI executive wave narratives.
+9. Persona Intelligence (PI): Multi-level branching assessments with Choice Tally, Likert Average, and Likert Sum scoring, consistency-pair checks, and team-compatibility grids.
+
+## Key Differentiators
+- Zero-registration guest participation with no raw IP capture or participant cookies.
+- AI Magic Wand authoring from plain text or PDF/DOCX/TXT/CSV/image attachments.
+- Built-in MCP server and OAuth 2.0 authorization for AI assistants.
+- Strict personal vs. organization workspace isolation via Flocci Account.
+- Flocci Graph integration: emits pulse.content.created, pulse.vote.submitted, pulse.session.started, and pulse.response.submitted (without storing vote choices or free-text answers) and consumes audience/objective cues from Flocci Leads, Workspaces, and Library.
+- Free to start: 1,000-credit Founders Gift + 500 free monthly credits; audience responses are always free.
